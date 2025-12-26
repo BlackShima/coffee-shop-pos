@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="CoffeeShopPOS:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/CoffeeShopPOS_jar</output-path>
+    <root id="archive" name="CoffeeShopPOS.jar">
+      <element id="module-output" name="CoffeeShopPOS" />
+    </root>
+  </artifact>
+</component>

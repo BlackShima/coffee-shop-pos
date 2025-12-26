@@ -39,7 +39,7 @@ A simple yet powerful Point of Sale system for small coffee shops built with Jav
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/coffee-shop-pos.git
+git clone https://github.com/BlackShima/coffee-shop-pos.git
 cd coffee-shop-pos
 ```
 
@@ -119,8 +119,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@blackshima](https://github.com/BlackShima)
+- Email: blackshima02@gmail.com
 
 ## 🙏 Acknowledgments
 
